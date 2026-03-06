@@ -1,0 +1,16 @@
+target/
+.idea/
+*.iml
+.vscode/
+*.swp
+.git/
+.gitignore
+*.log
+.DS_Store
+Thumbs.db
+*.jar
+*.war
+*.class
+docker-compose*.yml
+README.md
+DOCKER_README.md
